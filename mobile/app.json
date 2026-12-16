@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AI CareerPilot",
+    "slug": "ai-careerpilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#153d32" },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#153d32" } },
+    "plugins": ["expo-document-picker"]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ai-careerpilot",
+  "private": true,
+  "workspaces": [
+    "web",
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w web\"",
+    "dev:web": "npm run dev -w web",
+    "dev:api": "npm run dev -w backend",
+    "build": "npm run build -w web",
+    "start": "npm run start -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
